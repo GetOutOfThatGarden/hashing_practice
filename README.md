@@ -7,9 +7,3 @@ A learning exercise in Go cryptography: AES encryption following [this developer
 ```bash
 go run hash.go
 ```
-
----
-
-Free and open source. If it helped you, a ⭐ helps others find it - or support the work:
-
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/GetOutOfThatGarden)
